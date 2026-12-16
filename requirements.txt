@@ -1,7 +1,7 @@
 # Runtime dependencies; GPU training dependencies are separate.
 qwen-agent==0.0.34
 python-dotenv==1.2.2
-json_repair==0.59.9
+json_repair==0.60.1
 openai==2.32.0
 tavily-python==0.7.24
 httpx==0.28.1
